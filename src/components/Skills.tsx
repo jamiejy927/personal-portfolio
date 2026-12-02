@@ -13,7 +13,7 @@ function Icon({ icon }: { icon?: ToolIcon }) {
 
 export default function Skills() {
   return (
-    <Section id="skills" index="03" label="Skills" title="What I work with">
+    <Section id="skills" index="04" label="Skills" title="What I work with">
       <dl className="toolkit">
         {SKILLS.map((skill) => (
           <div key={skill.group} className="toolkit__row">

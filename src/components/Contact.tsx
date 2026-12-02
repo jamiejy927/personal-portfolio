@@ -14,7 +14,7 @@ export default function Contact() {
   };
 
   return (
-    <Section id="contact" index="05" label="Contact" title="Get in touch.">
+    <Section id="contact" index="06" label="Contact" title="Get in touch.">
       <p className="section__intro">Open to full-stack developer roles in {CONTACT.location}.</p>
 
       <div className="contact__primary">
@@ -30,6 +30,14 @@ export default function Contact() {
       </div>
 
       <dl className="contact__list">
+        <div className="contact__row">
+          <dt>Phone</dt>
+          <dd>
+            <a className="text-link" href={`tel:${CONTACT.phone.replace(/[^+\d]/g, '')}`}>
+              {CONTACT.phone}
+            </a>
+          </dd>
+        </div>
         <div className="contact__row">
           <dt>LinkedIn</dt>
           <dd>

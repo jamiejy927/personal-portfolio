@@ -1,5 +1,6 @@
-import cozyCafeShot from '../assets/projects/cozy-cafe.jpg';
-import pastLivesShot from '../assets/projects/past-lives.jpg';
+import avancadoShot from '../assets/projects/avancado.jpg';
+import sessioShot from '../assets/projects/sessio.jpg';
+import trimTeamShot from '../assets/projects/trim-team.jpg';
 
 export interface Project {
   title: string;
@@ -20,6 +21,7 @@ export interface ExperienceItem {
   org: string;
   place: string;
   summary: string;
+  projects?: Project[];
 }
 
 export const CONTACT: {
@@ -27,13 +29,15 @@ export const CONTACT: {
   location: string;
   github: string;
   linkedin: string;
+  phone: string;
   resume: string;
 } = {
   email: 'jamiejy927@gmail.com',
   location: 'Vancouver, BC',
   github: 'https://github.com/jamiejy927',
-  linkedin: 'https://www.linkedin.com/in/eunjeong-yang-9248a33a8/',
-  resume: '',
+  linkedin: 'https://www.linkedin.com/in/eunjeong-yang/',
+  phone: '+1 (604) 735 5365',
+  resume: '/Eunjeong-Yang-Resume.pdf',
 };
 
 export const CLIENT_PROJECTS: Project[] = [
@@ -42,7 +46,7 @@ export const CLIENT_PROJECTS: Project[] = [
     domain: 'Travel',
     tone: 'sand',
     kind: 'Hotel booking & reservation',
-    context: 'Web agency · Client project',
+    context: 'Client: SK · Nov 2023 – Nov 2024',
     summary:
       'A hotel booking service delivered as two branded sites running on a single codebase. I built the booking experience end to end.',
     points: [
@@ -56,7 +60,7 @@ export const CLIENT_PROJECTS: Project[] = [
     domain: 'Travel',
     tone: 'sky',
     kind: 'Global travel partnership platform',
-    context: 'Web agency · Client project',
+    context: 'Client: Tidesquare (SK Telecom) · Jan 2023 – Jun 2024',
     summary:
       'A travel partnership platform for a membership program. My work here later became the foundation for travel features in Benepia.',
     points: [
@@ -70,7 +74,7 @@ export const CLIENT_PROJECTS: Project[] = [
     domain: 'Healthcare',
     tone: 'sage',
     kind: 'Community voting for residents',
-    context: 'Web agency · Client project',
+    context: 'Client: Lotte Innovate · Jun 2024 – Sep 2024',
     summary:
       'A healthcare community platform for seniors. I owned the resident voting feature from the list page to vote completion.',
     points: [
@@ -80,18 +84,56 @@ export const CLIENT_PROJECTS: Project[] = [
     ],
     stack: ['Java', 'Spring Boot', 'Spring Security', 'WebClient', 'JavaScript', 'jQuery'],
   },
+];
+
+export const TEAM_PROJECTS: Project[] = [
   {
-    title: 'ThunderJob',
-    domain: 'Recruitment',
-    tone: 'lilac',
-    kind: 'Recruitment platform',
-    context: 'Web agency · Client project',
-    summary: 'A recruitment platform connecting employers and applicants. I worked on the backend APIs and business logic.',
+    title: 'Avancado',
+    domain: 'Pet community',
+    tone: 'sage',
+    cover: avancadoShot,
+    kind: 'Pet care & community platform',
+    context: 'Team of 4 · Term project · Oct 2026 – Present',
+    summary:
+      'A Vancouver pet community: neighbours share their pets, find a trusted sitter nearby and help bring lost pets home.',
     points: [
-      'Engineered backend APIs and business logic for the recruitment flow.',
-      'Implemented applicant features, including retrieving and updating applicant information.',
+      'Built the end-to-end sitter-matching marketplace: request posting, applications, owner selection, cancellation, completion, reviews and in-app chat.',
+      'Extended the Prisma data model so one sitter request can cover multiple pets.',
+      'Built the pet-friendly places map with Leaflet and geolocation, DB-backed places and categories, place reports and admin tools.',
     ],
-    stack: ['Java 17', 'Spring Boot 3', 'Spring Security', 'MyBatis', 'MySQL', 'Swagger'],
+    stack: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'Supabase', 'Leaflet'],
+    links: [{ label: 'Live', href: 'https://avancado-delta.vercel.app/' }],
+  },
+  {
+    title: 'Sessio',
+    domain: 'Events',
+    tone: 'lilac',
+    cover: sessioShot,
+    kind: 'Workshop & event registration app',
+    context: 'Team of 6 · Sep 2026',
+    summary:
+      'An event platform that replaces spreadsheets and emails: users book workshops in one click, admins manage sessions and attendees.',
+    points: [
+      'Built admin user management end to end: CRUD APIs with role-based separation, live search and the admin users UI.',
+      'Added a self-deletion guard and bcrypt password hashing for admin accounts.',
+    ],
+    stack: ['Next.js', 'TypeScript', 'MongoDB', 'Mongoose', 'Zod', 'Tailwind CSS'],
+    links: [{ label: 'Live', href: 'https://sessio-two-khaki.vercel.app/' }],
+  },
+  {
+    title: 'Trim Team',
+    domain: 'Booking',
+    tone: 'sage',
+    cover: trimTeamShot,
+    kind: 'Lawn-care booking app',
+    context: 'Team project · Aug 2026',
+    summary: 'Customers book lawn care in three steps; staff manage the schedule from an admin view.',
+    points: [
+      'Built the 3-step booking flow with a calendar that blocks booked and conflicting slots (full-day vs. half-day rules).',
+      'Prevented double-booking with client- and server-side validation (Next.js Server Actions); shipped through pull requests and code review.',
+    ],
+    stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS'],
+    links: [{ label: 'Live', href: 'https://trim-team.vercel.app/' }],
   },
 ];
 
@@ -99,10 +141,9 @@ export const PERSONAL_PROJECTS: Project[] = [
   {
     title: 'Cozy Cafe',
     domain: 'React app',
-    tone: 'sky',
-    cover: cozyCafeShot,
+    tone: 'lilac',
     kind: 'Cafe ordering web app',
-    context: 'School final project · 2026',
+    context: 'Personal project · 2026',
     summary:
       'A cafe ordering app with a paginated menu, category filters, favourites and a cart that persists between visits.',
     points: [
@@ -115,24 +156,6 @@ export const PERSONAL_PROJECTS: Project[] = [
       { label: 'GitHub', href: 'https://github.com/jamiejy927/cozy-cafe' },
     ],
   },
-  {
-    title: 'Past Lives',
-    domain: 'Website',
-    tone: 'stone',
-    cover: pastLivesShot,
-    kind: 'Film-inspired website',
-    context: 'School project',
-    summary: 'A website inspired by the film Past Lives, focusing on layout and visual storytelling.',
-    points: [
-      'Three-page static site (home, plot, information) with a shared header and navigation.',
-      'Hand-written semantic HTML and CSS with a restrained, editorial layout built around the film posters.',
-    ],
-    stack: ['HTML', 'CSS', 'Netlify'],
-    links: [
-      { label: 'Live', href: 'https://past-lives-website.netlify.app/' },
-      { label: 'GitHub', href: 'https://github.com/jamiejy927/past-lives-website' },
-    ],
-  },
 ];
 
 export const EXPERIENCE: ExperienceItem[] = [
@@ -143,20 +166,21 @@ export const EXPERIENCE: ExperienceItem[] = [
     place: 'Seoul, Korea',
     summary:
       'Full-stack developer at a digital agency, building and maintaining client web services end to end. Worked closely with UI/UX designers and planners to turn requirements and designs into working features.',
+    projects: CLIENT_PROJECTS,
   },
   {
-    period: 'Mar 2026 — Nov 2026',
+    period: 'Mar 2026 — Present',
     role: 'Barista',
     org: 'Starbucks',
     place: 'Vancouver, BC',
     summary:
-      'Customer service and daily store operations in a fast-paced, multicultural team. Known for reliability and owning my tasks.',
+      'Deliver fast, accurate service and communicate clearly in a high-volume, multicultural team.',
   },
 ];
 
 export const EDUCATION: ExperienceItem[] = [
   {
-    period: '2026 — Present',
+    period: 'Jan 2026 — Dec 2026',
     role: 'Diploma, Web Development',
     org: 'Cornerstone International Community College',
     place: 'Vancouver, BC',
@@ -180,15 +204,14 @@ export const EDUCATION: ExperienceItem[] = [
 
 export const HIGHLIGHTS: { value: string; label: string }[] = [
   { value: '2.5+', label: 'Years building production web apps' },
-  { value: '4', label: 'Client platforms shipped at a web agency' },
-  { value: 'Java · Spring', label: 'Backend APIs & business logic' },
-  { value: 'React · TS', label: 'Frontend interfaces' },
+  { value: '3', label: 'Client platforms shipped (SK, Lotte, SK Telecom)' },
+  { value: '3', label: 'Team projects live on Vercel' },
 ];
 
 export const SKILLS: { group: string; items: string[] }[] = [
   { group: 'Languages', items: ['Java', 'JavaScript', 'TypeScript', 'HTML', 'CSS'] },
-  { group: 'Frontend', items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'jQuery'] },
-  { group: 'Backend', items: ['Spring Boot', 'Spring Security', 'Spring Web', 'JPA', 'MyBatis', 'REST APIs', 'WebClient'] },
-  { group: 'Data', items: ['MySQL', 'PostgreSQL', 'Oracle', 'Redis', 'Prisma'] },
-  { group: 'Cloud & tools', items: ['AWS (S3, EC2)', 'Jenkins', 'Maven', 'Git', 'Swagger'] },
+  { group: 'Frontend', items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'Astro', 'jQuery'] },
+  { group: 'Backend', items: ['Spring Boot', 'Spring Security', 'JPA', 'MyBatis', 'Node.js', 'Express', 'Socket.io', 'REST APIs'] },
+  { group: 'Data', items: ['MySQL', 'PostgreSQL', 'MongoDB', 'Oracle', 'Redis', 'Prisma', 'Supabase'] },
+  { group: 'Cloud & tools', items: ['AWS (S3, EC2)', 'Vercel', 'Netlify', 'Jenkins', 'Git', 'Swagger'] },
 ];

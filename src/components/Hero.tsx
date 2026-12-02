@@ -34,6 +34,11 @@ export default function Hero() {
           <a className="btn" href={`mailto:${CONTACT.email}`}>
             Email
           </a>
+          {CONTACT.resume && (
+            <a className="btn" href={CONTACT.resume} target="_blank" rel="noopener noreferrer">
+              Résumé <span aria-hidden="true">↓</span>
+            </a>
+          )}
           <span className="hero__links">
             <a className="text-link" href={CONTACT.github} target="_blank" rel="noopener noreferrer">
               GitHub <span aria-hidden="true">↗</span>

@@ -1,7 +1,7 @@
 import Nav from './components/Nav';
 import Hero from './components/Hero';
 import Work from './components/Work';
-import Prints from './components/Prints';
+import Education from './components/Education';
 import Hideout from './components/Hideout';
 import Experience from './components/Experience';
 import About from './components/About';
@@ -19,10 +19,10 @@ function App() {
         <Hero />
         <About />
         <Experience />
-        <Skills />
         <Work />
+        <Skills />
+        <Education />
         <Hideout />
-        <Prints />
         <Contact />
       </main>
       <footer className="footer">

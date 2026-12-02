@@ -3,8 +3,8 @@ import { useEffect, useRef } from 'react';
 const LINKS = [
   { href: '#about', label: 'About' },
   { href: '#experience', label: 'Experience' },
+  { href: '#work', label: 'Projects' },
   { href: '#skills', label: 'Skills' },
-  { href: '#work', label: 'Work' },
   { href: '#contact', label: 'Contact' },
 ];
 
