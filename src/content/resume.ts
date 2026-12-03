@@ -1,3 +1,4 @@
+import cozyCafeShot from '../assets/projects/cozy-cafe.jpg';
 import avancadoShot from '../assets/projects/avancado.jpg';
 import sessioShot from '../assets/projects/sessio.jpg';
 import trimTeamShot from '../assets/projects/trim-team.jpg';
@@ -142,6 +143,7 @@ export const PERSONAL_PROJECTS: Project[] = [
     title: 'Cozy Cafe',
     domain: 'React app',
     tone: 'lilac',
+    cover: cozyCafeShot,
     kind: 'Cafe ordering web app',
     context: 'Personal project · 2026',
     summary:
