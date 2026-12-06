@@ -47,7 +47,7 @@ export const CLIENT_PROJECTS: Project[] = [
     domain: 'Travel',
     tone: 'sand',
     kind: 'Hotel booking & reservation',
-    context: 'Client: SK · Nov 2023 – Nov 2024',
+    context: 'Client: Tidesquare (Benepia, SK) · Nov 2023 – Nov 2024',
     summary:
       'A hotel booking service delivered as two branded sites running on a single codebase. I built the booking experience end to end.',
     points: [
