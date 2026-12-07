@@ -182,7 +182,7 @@ export const EXPERIENCE: ExperienceItem[] = [
 
 export const EDUCATION: ExperienceItem[] = [
   {
-    period: 'Jan 2026 — Dec 2026',
+    period: 'Jan 2026 — Present',
     role: 'Diploma, Web Development',
     org: 'Cornerstone International Community College',
     place: 'Vancouver, BC',
