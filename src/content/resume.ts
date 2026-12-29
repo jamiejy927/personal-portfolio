@@ -94,7 +94,7 @@ export const TEAM_PROJECTS: Project[] = [
     tone: 'sage',
     cover: avancadoShot,
     kind: 'Pet care & community platform',
-    context: 'Team of 4 · Term project · Oct 2026 – Present',
+    context: 'Team of 4 · Term project · Oct – Dec 2026',
     summary:
       'A Vancouver pet community: neighbours share their pets, find a trusted sitter nearby and help bring lost pets home.',
     points: [
@@ -186,7 +186,7 @@ export const EDUCATION: ExperienceItem[] = [
     role: 'Diploma, Web Development',
     org: 'Cornerstone International Community College',
     place: 'Vancouver, BC',
-    summary: '',
+    summary: 'Coursework completed Dec 2026.',
   },
   {
     period: 'Mar 2019 — Feb 2022',

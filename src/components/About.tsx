@@ -10,7 +10,7 @@ export default function About() {
         </p>
         <p>
           Before code, I studied photography. It taught me to look closely, frame what matters and edit out the rest — the
-          same habits I bring to software. I&apos;m currently studying Web Development in Vancouver and looking for my next
+          same habits I bring to software. I&apos;ve just completed my Web Development coursework in Vancouver and I&apos;m looking for my next
           role on a product or web team.
         </p>
       </div>
